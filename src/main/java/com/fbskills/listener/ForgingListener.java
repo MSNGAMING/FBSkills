@@ -14,6 +14,7 @@ import org.bukkit.event.inventory.InventoryClickEvent;
 import org.bukkit.inventory.AnvilInventory;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.SmithingInventory;
+import org.bukkit.inventory.view.AnvilView;
 
 import java.util.Set;
 
@@ -61,7 +62,7 @@ public class ForgingListener implements Listener {
             ItemStack result = anvil.getItem(2);
             if (result != null && result.getType() != Material.AIR) {
                 // Ensure player can afford the anvil repair cost
-                if (player.getLevel() < anvil.getRepairCost()) {
+                if (event.getView() instanceof AnvilView anvilView && player.getLevel() < anvilView.getRepairCost()) {
                     return;
                 }
 

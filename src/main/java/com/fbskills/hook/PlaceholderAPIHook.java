@@ -31,7 +31,7 @@ public class PlaceholderAPIHook extends PlaceholderExpansion {
 
     @Override
     public @NotNull String getAuthor() {
-        return "Sriram";
+        return "FrostByte";
     }
 
     @Override

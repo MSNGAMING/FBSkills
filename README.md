@@ -65,9 +65,9 @@ cd FBSkills
 ```
 
 Compiled jar artifact will be located at:
-`build/libs/FBSkills-1.0.0.jar`
+`build/libs/FBSkills-1.1.0.jar`
 
 ---
 
 ## 📄 License
-All rights reserved © 2026 FrostByte (Sriram).
+All rights reserved © 2026 FrostByte.
